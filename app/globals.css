@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(240 10% 15%);
+  --text: hsl(240 10% 90%);
+  --accent: hsl(195 90% 55%);
+  --border: hsl(240 10% 30%);
+  --primary: hsl(240 80% 50%);
+  --surface: hsl(240 10% 20%);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
